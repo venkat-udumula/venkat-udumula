@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Venkat Udumula
 
-<!--
-**venkat-udumula/venkat-udumula** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software engineer based in Toronto, Canada.
 
-Here are some ideas to get you started:
+I care about building reliable software, clean architecture, and automation that removes repetitive work. This profile is where I share projects, experiments, and lessons from building.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Focus
+
+- Software engineering and maintainable code
+- Automation and developer tooling
+- Open-source collaboration
+
+## Currently
+
+- Building my portfolio and open-source projects
+- Exploring developer tools and open-source software
+
+## Connect
+
+- GitHub: [@venkat-udumula](https://github.com/venkat-udumula)
+- Location: Toronto, Canada
