@@ -1,6 +1,6 @@
 # Hi, I'm Venkat Udumula
 
-Senior SDET and automation developer at Cognizant, based in Toronto, Canada.
+Senior SDET and automation developer based in Toronto, Canada.
 
 I build reliable test automation and care about clean code, CI/CD, and developer tooling. This profile is where I share projects, experiments, and lessons from building.
 
